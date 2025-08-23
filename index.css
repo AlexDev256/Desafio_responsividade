@@ -1,0 +1,76 @@
+*{
+    margin:0;
+    padding: 0;
+-webkit-font-smoothing: antialiased;
+
+}
+
+body{
+    font-family: 'Epilogue', sans-serif;
+    background-color: #28293E;
+    color:#fff;
+}
+.page{
+    max-width: 30rem;
+    padding: 0 1.4375rem;
+    margin:0 auto;
+    margin-bottom: 2rem;
+}
+
+main{
+    display: grid;
+    gap: 2rem;
+    padding-bottom: 6.5635rem;
+
+
+}
+
+img{
+    width: 100%;
+    height: auto;
+}
+header{
+    margin: 6rem 0;
+ text-align: center;
+}
+header p{
+    font-weight: 400;
+    font-size: 1rem;
+    line-height: 2rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #bbb3e6
+}
+header h1{
+    font-weight: 800;
+    font-size: 2.5rem;
+    line-height: 3rem;
+}
+.card img{
+    height: 26rem;
+    border-radius: 6px;
+    object-fit: cover;
+}
+
+
+@media(min-width: 930px){
+    .page{
+        max-width: 73rem;
+    }
+    main{
+        grid-template-areas: "A B B"
+        "C C D";
+    }
+
+    main div:nth-child(1){
+        grid-area: A;
+    }
+    main div:nth-child(2){
+        grid-area: B;
+    }
+    main div:nth-child(3){
+        grid-area: C;
+    }
+    main div:nth-child(4){
+        grid-area: D;
+    }
